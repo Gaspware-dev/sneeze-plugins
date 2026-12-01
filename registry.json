@@ -1,1 +1,10 @@
-
+{
+  "plugins": [
+    {
+      "id": "cms",
+      "name": "Tissue",
+      "description": "Markdown posts, a remote JSON cache, and static publish to posts.html, posts/, tag pages, feeds, and sitemap.xml",
+      "repo": "Gaspware-dev/Tissue"
+    }
+  ]
+}
