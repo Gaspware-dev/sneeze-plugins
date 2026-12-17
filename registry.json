@@ -4,7 +4,18 @@
       "id": "cms",
       "name": "Tissue",
       "description": "Markdown posts, a remote JSON cache, and static publish to posts.html, posts/, tag pages, feeds, and sitemap.xml",
-      "repo": "Gaspware-dev/Tissue"
+      "repo": "Gaspware-dev/Tissue",
+      "homepage": "https://github.com/Gaspware-dev/Tissue",
+      "logo": "assets/logo.png",
+      "author": "Gaspware",
+      "license": "MPL-2.0",
+      "tags": ["blog", "content", "feeds"],
+      "featured": true,
+      "verified": true,
+      "min_sneeze": "2.1.0",
+      "min_api": 9,
+      "screenshots": ["assets/screenshot-1.png", "assets/screenshot-2.png"],
+      "versions": { "<version>": "<sha256 of that version's zip>" }
     }
   ]
 }
